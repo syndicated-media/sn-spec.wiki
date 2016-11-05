@@ -1,3 +1,11 @@
 Below is a list of people and groups who are official partners of the working group.
 
-***Currently there are no requirements for being a partner. This may change in the future, which could impact a group's status as partner.***
+**Partners are folks who have made a commitment to the following:**
+
+- Identify problems, and document them in a way that promotes discussion
+- Actively participate in constructive discussions regarding possible solutions to those problems
+- Help determine which problems should be solved and in what order
+- Understand that this is a loosely coupled group, and different people have different needs
+- Efficiently work with others to formulate a single best-fit solution to each prioritized problem
+- Adopt and integrate new standards in a complete, correct, and timely manner
+- Promote the group and standards, and invite and welcome new participants
