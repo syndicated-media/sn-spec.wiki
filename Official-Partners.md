@@ -8,5 +8,5 @@ Below is a list of people and groups who are official partners of the working gr
 - Understand that this is a loosely coupled group, and different people have different needs
 - Efficiently work with others to formulate a single best-fit solution to each prioritized problem
 - Willingly ignore prior or future proprietary solutions to problems that affect the medium generally
-- Adopt and integrate new standards in a complete, correct, and timely manner
+- Adopt and integrate new or updated standards in a complete, correct, and timely manner
 - Promote the group and standards, and invite and welcome new participants
