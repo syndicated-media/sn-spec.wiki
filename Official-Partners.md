@@ -1,5 +1,8 @@
 Below is a list of people and groups who are official partners of the working group.
 
+- [Acast](https://www.acast.com/)
+- [PRX](https://www.prx.org/)/[Radiotopia](http://www.radiotopia.fm/)
+
 **Partners are folks who have made a commitment to the following:**
 
 - Identify problems, and document them in a way that promotes discussion
