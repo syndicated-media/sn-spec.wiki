@@ -28,6 +28,12 @@ A feed MUST use UTF-8 character encoding.
 
 A feed MUST have a media type of `application/rss+xml`.
 
+## Feed Hosting
+
+A feed MUST be available via HTTPS.
+
+## Media Hosting
+
 ## Audio Formats, Encoding, and Acoustics
 
 ### Loudness
