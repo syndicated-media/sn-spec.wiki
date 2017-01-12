@@ -5,6 +5,8 @@ Below is a list of people and groups who are official partners of the working gr
 - [Pop Up Archive](https://www.popuparchive.com/)
 - [RadioPublic](http://www.radiopublic.com/)
 - [TapeWrite](https://tapewrite.com/about)
+- [Omny Studio](https://omnystudio.com/learn)
+- [ART19](https://art19.com/)
 
 **Partners are folks who have made a commitment to the following:**
 
