@@ -8,6 +8,7 @@ Below is a list of people and groups who are official partners of the working gr
 - [Omny Studio](https://omnystudio.com/learn)
 - [ART19](https://art19.com/)
 - [Backtracks](https://www.backtracks.io/)
+- [PodDB](http://poddb.me/)
 
 **Partners are folks who have made a commitment to the following:**
 
