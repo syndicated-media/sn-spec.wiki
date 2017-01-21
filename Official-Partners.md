@@ -10,6 +10,7 @@ Below is a list of people and groups who are official partners of the working gr
 - [Backtracks](https://www.backtracks.io/)
 - [PodDB](http://poddb.me/)
 - [Auphonic](https://auphonic.com/)
+- [Daniel J. Lewis/The Audacity to Podcast](https://theaudacitytopodcast.com/)
 
 **Partners are folks who have made a commitment to the following:**
 
