@@ -1,0 +1,1 @@
+The term **syndicated.media** should be capitalized like a common noun.
