@@ -50,6 +50,8 @@ A feed used for podcasting describes fully (or provides access to resources that
 
 Feeds adhere strictly to the **[RSS 2.0 Specification](http://cyber.harvard.edu/rss/rss.html)**, use **UTF-8 character encoding**, and have a **media type of `application/rss+xml`**.
 
+Other parts of the syndicated.media standards may restrict how aspects of RSS 2.0 can be used. That is to say, syndicated.media standards include a subset of the full RSS 2.0 Specification, but all feeds conforming to syndicated.media standards do adhere entirely to the RSS 2.0 Specification.
+
 #### 2.1.1 URL attribute of enclosures
 
 The RSS 2.0 Specification includes the [following language](http://cyber.harvard.edu/rss/rss.html#ltenclosuregtSubelementOfLtitemgt) in the context of URL's used for enclosure elements:
