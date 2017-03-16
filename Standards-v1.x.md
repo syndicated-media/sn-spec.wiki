@@ -73,3 +73,11 @@ The [namespace name](https://en.wikipedia.org/wiki/XML_namespace#Namespace_names
 ```
 https://schema.syndicated.media/core/1.0/
 ```
+
+#### 3.1.1 Namespace Implementation Note
+
+Clients making use of the syndicated.media core extension namespace (as well as other syndicated.media namespaces, and namespaces designed by other groups) should parse XML data for feeds based on the namespace name, **not** the prefix used for tags in the feed. 
+
+As an example, a feed parser should not search specifically for `<itunes:image>` tags, it should search for `<image>` tags within the `http://www.itunes.com/dtds/podcast-1.0.dtd` namespace that Apple has defined.
+
+There should be **no** expectation that feeds will use any particular prefix for a given namespace. Even though it is extremely common for feeds to use an `itunes:` prefix for tags within the Apple namespace, programming parsers to make that assumption is fragile. Nearly all popular XML parsing libraries properly support XML namespace name-to-prefix mapping.
