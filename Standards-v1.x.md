@@ -40,7 +40,7 @@ The collective purpose of these standards is to unambiguously define the formats
 
 Due to the nature and history of podcasting as a decentralized, distributed platform, many technical and non-technical aspects of the medium are lacking clarity. These standards are being selected and designed to eliminate the ambiguity that exists within the platform, and introduce new capabilities in a way that better guarantees widespread adoption.
 
-A main goal of the syndicated.media standards is to create an environment where the interaction between any pair of consumers and producers of podcasting data in which each side conforms to the standards will be predictable and reliable.
+A main goal of the syndicated.media standards is to create an environment where the interaction between any pair of consumers and producers of podcasting data in which each side conforms to the standards will be predictable and reliable. As such, conformance to any specific version of the syndicated.media standard is considered to be all-or-nothing.
 
 ## 2 Syndication Fundamentals
 
