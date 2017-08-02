@@ -130,3 +130,5 @@ In order to reduce unnecessary variability, date-time values for podcast feeds a
 - the time includes seconds
 - values is expressed in Coordinated Universal Time (UTC)
 - the time zone is indicated using either `UT` or `Z`
+
+**Example:** `Sat, 07 Sep 2002 07:14:00 UT`
