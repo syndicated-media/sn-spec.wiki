@@ -84,4 +84,6 @@ There should be **no** expectation that feeds will use any particular prefix for
 
 #### 3.1.2 Example core namespace prefix
 
-With the preceding implementation note in mind, code examples in this document and elsewhere will (and should) use the prefix `smcore:`. A single prefix is used in documentation and examples for the sake of consistency, not as an indication that it is more correct or preferred when making use of the extensions in real-world situations. As stated in the previous note, it would be **incorrect** to build a parser that strictly matches on tags with a string literal prefix of `smcore:`, despite its use in this document.
+With the preceding implementation note in mind, code examples in this document and elsewhere will (and should) use the prefix `smcore:`. A single prefix is used in documentation and examples for the sake of consistency, not as an indication that it is more correct or preferred when making use of the extensions in real-world situations.
+
+As stated in the previous note, it would be **incorrect** to build a parser that strictly matches on tags with a string literal prefix of `smcore:`, despite its use in this document.
