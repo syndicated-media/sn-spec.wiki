@@ -98,12 +98,14 @@ These elements should generally not be included in an RSS feed used for podcasti
 
 The following **channel** elements are unrecognized:
 
+- `category`
 - `cloud`
 - `rating`
 - `textInput`
 
 The following **item** elements are unrecognized:
 
+- `category`
 - `comments`
 
 ### 4.2 Elements with restricted definitions
