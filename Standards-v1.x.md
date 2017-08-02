@@ -102,7 +102,7 @@ The following **channel** elements are unrecognized:
 - `rating`
 - `textInput`
 
-The following *item* elements are unrecognized:
+The following **item** elements are unrecognized:
 
 - `comments`
 
