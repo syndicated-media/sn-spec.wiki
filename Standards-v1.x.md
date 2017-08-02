@@ -81,3 +81,7 @@ Clients making use of the syndicated.media core extension namespace (as well as 
 As an example, a feed parser should not search specifically for `<itunes:image>` tags, it should search for `<image>` tags within the `http://www.itunes.com/dtds/podcast-1.0.dtd` namespace that Apple has defined.
 
 There should be **no** expectation that feeds will use any particular prefix for a given namespace. Even though it is extremely common for feeds to use an `itunes:` prefix for tags within the Apple namespace, programming parsers to make that assumption is fragile. Nearly all popular XML parsing libraries properly support XML namespace name-to-prefix mapping.
+
+#### 3.1.2 Example core namespace prefix
+
+With the preceding implementation note in mind, code examples in this document and elsewhere will (and should) use the prefix `smcore:`. A single prefix is used in documentation and examples for the sake of consistency, not as an indication that it is more correct or preferred when used in real-world situations. As stated in the previous note, it would be **incorrect** to build a parser that strictly matches on tags with a string literal prefix of `smcore:`, despite its use in this document.
