@@ -87,3 +87,24 @@ There should be **no** expectation that feeds will use any particular prefix for
 With the preceding implementation note in mind, code examples in this document and elsewhere will (and should) use the prefix `smcore:`. A single prefix is used in documentation and examples for the sake of consistency, not as an indication that it is more correct or preferred when making use of the extensions in real-world situations.
 
 As stated in the previous note, it would be **incorrect** to build a parser that strictly matches on tags with a string literal prefix of `smcore:`, despite its use in this document.
+
+## 4 RSS 2.0 Restrictions
+
+### 4.1 Unrecognized elements
+
+Several elements defined by the RSS 2.0 spec are not relevant in a modern podcasting system. These elements have lost their usefulness for various reasons, such a dependency on a protocol that is not widely used, or providing a function that is well outside the needs of podcasting clients or users.
+
+These elements should generally not be included in an RSS feed used for podcasting, and podcasting clients should not attempt to interpret, present, or act on the data defined by them.
+
+The following **channel** elements are unrecognized:
+
+- `cloud`
+- `rating`
+- `textInput`
+
+The following *item* elements are unrecognized:
+
+- `comments`
+
+### 4.2 Elements with restricted definitions
+
