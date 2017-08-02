@@ -124,11 +124,11 @@ Elements with date-time values (e.g. `pubDate` and `lastBuildDate`) must conform
 
 In order to reduce unnecessary variability, date-time values for podcast feeds adhering to the syndicated.media standards should follow these additional formatting restrictions:
 
-- the year is expressed with four characters
-- the day-of-week is included
-- the day (day-of-month) is expressed with two characters
-- the time includes seconds
+- the year is expressed with four characters; never two characters
+- the day-of-week is included (not optional)
+- the day (day-of-month) is expressed with two characters; never one character
+- the time includes seconds (not optional)
 - values is expressed in Coordinated Universal Time (UTC)
-- the time zone is indicated using either `UT` or `Z`
+- the time zone is indicated using either `UT` or `Z`; never `GMT`, `+0000`, etc
 
 **Example:** `Sat, 07 Sep 2002 07:14:00 UT`
