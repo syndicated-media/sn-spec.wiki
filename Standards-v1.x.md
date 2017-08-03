@@ -88,7 +88,7 @@ With the preceding implementation note in mind, code examples in this document a
 
 As stated in the previous note, it would be **incorrect** to build a parser that strictly matches on tags with a string literal prefix of `smcore:`, despite its use in this document.
 
-## 4 RSS 2.0 Restrictions
+## 4 RSS Restrictions
 
 ### 4.1 Unrecognized elements
 
