@@ -100,8 +100,11 @@ The following **channel** elements are unrecognized:
 
 - `category`
 - `cloud`
+- 'ttl'
 - `rating`
 - `textInput`
+- 'skipHours'
+- 'skipDays'
 
 The following **item** elements are unrecognized:
 
