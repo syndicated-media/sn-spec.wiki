@@ -118,6 +118,8 @@ The channel-level **image** element is defined as having a maximum width and hei
 
 When used in feeds for podcasting, the images linked to by this element should be as large as is allowed by these maximums, while retaining the square aspect ratio. This means they should be 144 pixels in both dimensions. As this is a fairly diminutive image size on many modern devices, the main purpose of these images should be considered to be a thumbnail.
 
+The `image` element, even with these restrictions, is considered to have very limited useful value. Clients should not assume it will be included in feeds. Its inclusion in feeds is not encouraged.
+
 #### 4.2.2 date-times
 
 Elements with date-time values (e.g. `pubDate` and `lastBuildDate`) must conform to RFC 822 in RSS 2.0. An exception is made that "the year may be expressed with two characters or four characters".
