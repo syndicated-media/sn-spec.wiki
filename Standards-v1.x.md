@@ -134,3 +134,7 @@ In order to reduce unnecessary variability, date-time values for podcast feeds a
 - the time zone is indicated using either `UT` or `Z`; never `GMT`, `+0000`, etc
 
 **Example:** `Sat, 07 Sep 2002 07:14:00 UT`
+
+#### 4.2.3 guid
+
+The use of a `guid` value as a permalink is not supported. Clients should always behave as though the `isPermaLink` attribute is not present. Feeds should not include the attribute or, if they must include it for some reason, the value would be something other than `true` (`false` would be ideal).
