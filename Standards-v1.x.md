@@ -112,13 +112,13 @@ The following **item** elements are unrecognized:
 
 The definitions of some elements in the RSS 2.0 spec are too broad or permissive to be useful in the context of podcasting. By restricting the scope of such definitions these elements become viable parts of a feed. None of these restricted definitions fundamentally change the purpose of the elements.
 
-#### image
+#### 4.2.1 image
 
 The channel-level **image** element is defined as having a maximum width and height of 144 and 400, respectively. Artwork for podcasting content has standardized on square aspect ratios, and the emergence of devices with high pixel densities has put these maximums at odds with expectations.
 
 When used in feeds for podcasting, the images linked to by this element should be as large as is allowed by these maximums, while retaining the square aspect ratio. This means they should be 144 pixels in both dimensions. As this is a fairly diminutive image size on many modern devices, the main purpose of these images should be considered to be a thumbnail.
 
-#### date-times
+#### 4.2.2 date-times
 
 Elements with date-time values (e.g. `pubDate` and `lastBuildDate`) must conform to RFC 822 in RSS 2.0. An exception is made that "the year may be expressed with two characters or four characters".
 
