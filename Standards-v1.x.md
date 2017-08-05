@@ -134,7 +134,7 @@ In order to reduce unnecessary variability, date-time values for podcast feeds a
 - the day (day-of-month) is expressed with two characters; never one character
 - the time includes seconds (not optional)
 - values is expressed in Coordinated Universal Time (UTC)
-- the time zone is indicated using either `UT` or `Z`; never `GMT`, `+0000`, etc
+- the time zone is indicated using `UT`; never `Z`, `GMT`, `+0000`, etc
 
 **Example:** `Sat, 07 Sep 2002 07:14:00 UT`
 
